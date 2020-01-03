@@ -4,3 +4,6 @@
   - [/v2/refunds](Reembolsos---Devoluciones)
   - [/v2/customers](Clientes)
   - [/v2/cards](Tarjetas)
+  - [/v2/plans](Planes)
+  - [/v2/subscriptions](Suscripciónes)
+  - [/v2/orders](Ordenes)
