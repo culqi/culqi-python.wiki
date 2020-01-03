@@ -1,2 +1,2 @@
 * Recursos
-  - [/charges](/Cargos)
+  - [/charges](Cargos)
