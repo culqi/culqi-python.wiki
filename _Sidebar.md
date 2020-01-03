@@ -1,2 +1,2 @@
-* Recursos
+* **Recursos**
   - [/charges](Cargos)
