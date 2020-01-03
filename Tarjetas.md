@@ -1,12 +1,10 @@
 ## Crear
 
 ```python
-card_data = {
-      "token_id": token["data"]["id"],
-      "customer_id": customer["data"]["id"],
-}
-
-card = client.card.create(data=card_data)
+card = client.card.create({
+      "token_id": "CARD_TOKEN",
+      "customer_id": "CUSTOMER_ID",
+})
 print(card["data"])
 ```
 
