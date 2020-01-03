@@ -1,4 +1,4 @@
 * [Inicialización](Inicialización)
 * **Recursos**
-  - [/charges](Cargos)
-  - [/refunds](Reembolsos---Devoluciones)
+  - [/v2/charges](Cargos)
+  - [/v2/refunds](Reembolsos---Devoluciones)
