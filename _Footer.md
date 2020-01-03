@@ -1,1 +1,1 @@
-Culqi - 2020
+Culqi Developers - 2020
